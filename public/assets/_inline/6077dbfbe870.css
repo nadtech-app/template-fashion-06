@@ -1,0 +1,121 @@
+
+	.shop-filter .shop-filter-item.color.xanh label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-xanh,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-xanh,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-xanh{
+		background-color: #00ffde;
+	}
+	.shop-filter .shop-filter-item.color.do label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-do,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-do,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-do{
+		background-color: #ff0000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.tim label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-tim,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-tim,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-tim{
+		background-color: #fc00ff;
+	}
+	.shop-filter .shop-filter-item.color.vang label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-vang,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-vang,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-vang{
+		background-color: #f1ff00;
+	}
+	.shop-filter .shop-filter-item.color.da label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-da,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-da,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-da{
+		background-color: #f8e8e8;
+	}
+	.shop-filter .shop-filter-item.color.hong label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-hong,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-hong,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-hong{
+		background-color: #f08f8f;
+	}
+	.shop-filter .shop-filter-item.color.xam label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-xam,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-xam,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-xam{
+		background-color: #ababab;
+	}
+	.shop-filter .shop-filter-item.color.xanh-reu label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-xanh-reu,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-xanh-reu,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-xanh-reu{
+		background-color: #619214;
+	}
+	.shop-filter .shop-filter-item.color.cam label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-cam,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-cam,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-cam{
+		background-color: #ff9900;
+	}
+	.shop-filter .shop-filter-item.color.xanh-la label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-xanh-la,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-xanh-la,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-xanh-la{
+		background-color: #b2ff00;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}
+	.shop-filter .shop-filter-item.color.den label,
+	.main-product-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	#product-quickview .product-quickview-right .product-quickview-swatch .product-sw-line .product-sw-select .product-sw-select-item.sw-color .product-sw-select-item-span span.sw-color-den,
+	.product-item-detail-variants-colors .product-item-detail-variants-color-den{
+		background-color: #000000;
+	}

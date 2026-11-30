@@ -1,0 +1,5 @@
+
+	@media(max-width: 1024px){ 
+		footer.footer,
+		footer.footers2{ padding-bottom: 50px; }
+	}
