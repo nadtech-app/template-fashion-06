@@ -1,0 +1,35 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+.main-product .main-product-wrap .main-product-right .main-product-share .main-product-share-cta i[class*="fa-"]{font-size:20px;line-height:1}
+.main-product .main-product-wrap .main-product-right .main-product-share .main-product-share-popup .main-product-share-popup-head a i[class*="fa-"]{font-size:32px;line-height:1}
+.main-collection .main-collection-wrap .shop-filter-choose ul li i[class*="fa-"]{font-size:7.5px;line-height:1}
+.main-collection .main-collection-wrap .main-collection-head .shop-sort-style .shop-filter-mobile-btn button i[class*="fa-"]{font-size:25px;line-height:1}
+@media (max-width: 1024px){.main-collection .main-collection-wrap.horizontal .main-collection-left .shop-filter-wrap.shop-filter-mobile .head-for-mobile button i[class*="fa-"],.main-collection .main-collection-wrap.vertical .main-collection-left .shop-filter-wrap.shop-filter-mobile .head-for-mobile button i[class*="fa-"]{font-size:15px;line-height:1}}
+.main-article .main-article-share .main-article-share-cta i[class*="fa-"]{font-size:20px;line-height:1}
+.main-article .main-article-share .main-article-share-popup .main-article-share-popup-head a i[class*="fa-"]{font-size:32px;line-height:1}
+.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:25px;line-height:1}
+@media (max-width: 1024px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:24px;line-height:1}}
+@media (max-width: 991px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:23px;line-height:1}}
+@media (max-width: 767px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:22px;line-height:1}}
+@media (max-width: 480px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:21px;line-height:1}}
+@media (max-width: 360px){.main-article>.container .main-article-menu label span i[class*="fa-"]{font-size:20px;line-height:1}}
+.main-article>.container .main-article-wrap .main-article-comment .main-article-comment-data .main-article-comment-data-head .main-article-comment-data-head-total i[class*="fa-"]{font-size:20px;color:#6f5948;line-height:1}
+.shop-pagination>a i[class*="fa-"],.shop-pagination>span i[class*="fa-"]{font-size:10px;color:var(--color1);line-height:1}
+.header .header-top .header-center form i[class*="fa-"]{font-size:20px;line-height:1}
+.header .header-top .header-right .shop-tool i[class*="fa-"]{font-size:20px;line-height:1}
+@media (max-width: 480px){.header .header-top .header-right .shop-tool i[class*="fa-"]{font-size:17.5px;line-height:1}}
+.header .header-menu .header-menu-wrap .header-menu-left i[class*="fa-"]{font-size:20px;color:#FFF;line-height:1}
+@media (max-width: 1201px){.header .header-menu .header-menu-wrap .header-menu-center nav .menu0>li.header-menu-mob-center-head button i[class*="fa-"]{font-size:15px;line-height:1}}
+@media (max-width: 1201px){.header .header-menu .header-menu-wrap .header-menu-center nav .menu0>li.header-menu-mob-center-foot form button i[class*="fa-"]{font-size:20px;line-height:1}}
+.header .header-menu .header-menu-wrap .header-menu-right a i[class*="fa-"]{font-size:40px;line-height:1}
+@media (max-width: 1201px){.headers2 .headers2-wrap .headers2-center nav .menu0>li.headers2-center-menu-mob-head button i[class*="fa-"]{font-size:15px;line-height:1}}
+@media (max-width: 1201px){.headers2 .headers2-wrap .headers2-center nav .menu0>li.headers2-center-menu-mob-foot form button i[class*="fa-"]{font-size:20px;line-height:1}}
+.product-item .product-item-wrap .product-item-top .product-item-actions button.shop-wishlist-button-add i[class*="fa-"]{font-size:20px;line-height:1}
+@media (hover: hover){.product-item .product-item-wrap .product-item-top .product-item-actions button.shop-wishlist-button-add:hover i[class*="fa-"]{color:#F30;line-height:1}}
+.product-item-small .product-item-small-wrap .product-item-small-info .product-item-small-info-action button i[class*="fa-"]{font-size:15px;line-height:1}
+.shop-menu-mobile .shop-menu-mobile-head button i[class*="fa-"]{font-size:15px;line-height:1}
+.shop-menu-mobile .shop-menu-mobile-foot form button i[class*="fa-"]{font-size:20px;line-height:1}
+.shop-wishlist-modal .shop-wishlist-modal-head .container button i[class*="fa-"]{font-size:15px;line-height:1}
+.shop-compare-modal .shop-compare-modal-head .container button i[class*="fa-"]{font-size:15px;line-height:1}
+.popup-mrweb .icon i[class*="fa-"]{font-size:20px;color:#ffffff;line-height:1}
+.popup-mrweb .content .close-popup-mrweb i[class*="fa-"]{font-size:15px;line-height:1}
+.carousel__button i[class*="fa-"]{font-size:var(--carousel-button-svg-height, 50%);line-height:1}

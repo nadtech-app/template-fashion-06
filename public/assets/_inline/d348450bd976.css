@@ -1,0 +1,20 @@
+
+	:root{
+		--color_bg: #FFF;
+		--color_bg_item: #F9F9F9 /* F7FAFF */;
+		--color_main: #fcc419;
+		--color_main2:  #2e3192;
+		--color_main3: #fce3ea;
+		--color1: #333;
+		--color2: #FFF;
+		--border_radius: 0;
+		--image_title: url("/assets/cdn/100/513/073/themes/983915/assets/image_title_all.webp"); 
+			}
+	body, html{ 
+		font-family: 'Oswald', sans-serif !important;
+		background-color: var(--color_bg) !important;
+	}
+	.home-slider-main:not(.slick-initialized){ display: flex !important; overflow: hidden !important; }
+	.home-slider-main:not(.slick-initialized) .home-slider-main-item{ min-width: 100% !important; }
+	.lazyload{ opacity: 0; visibility: hidden }
+	.lazyload.loaded{ opacity: 1; visibility: visible }
